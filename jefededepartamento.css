@@ -1,0 +1,156 @@
+@import '../shared.css';
+
+.sh-hero-name {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 4px 0 8px 0;
+}
+
+.sh-hero-date {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+/* ── HEADER ── */
+.jd-header {
+  margin-bottom: 20px;
+}
+
+.jd-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.jd-subtitle {
+  font-size: 0.85rem;
+  color: var(--text-soft);
+  margin-top: 4px;
+}
+
+/* ── STATS ── */
+.jd-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.jd-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px !important;
+  margin-bottom: 0 !important;
+}
+
+.jd-stat-number {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1;
+}
+
+.jd-stat-label {
+  font-size: 0.8rem;
+  color: var(--text-soft);
+  margin-top: 4px;
+}
+
+/* ── CARD DOCENTES ── */
+.jd-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.jd-gestionar {
+  font-size: 0.85rem;
+  color: var(--navy);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.jd-gestionar:hover {
+  text-decoration: underline;
+}
+
+.jd-docentes-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+}
+
+.jd-docente-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 16px 16px 0;
+  border-top: 1px solid var(--gray-200);
+}
+
+.jd-docente-row:nth-child(odd) {
+  padding-right: 32px;
+  border-right: 1px solid var(--gray-200);
+}
+
+.jd-docente-inactivo .jd-docente-nombre,
+.jd-docente-inactivo .jd-docente-materia,
+.jd-docente-inactivo .jd-docente-horas {
+  color: var(--text-muted) !important;
+}
+
+.jd-docente-inactivo .jd-btn-editar {
+  color: var(--text-muted) !important;
+}
+
+.jd-docente-nombre {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--navy);
+  margin: 0;
+}
+
+.jd-docente-materia {
+  font-size: 0.78rem;
+  color: var(--text-soft);
+  margin: 3px 0 0 0;
+}
+
+.jd-docente-horas {
+  font-size: 0.78rem;
+  color: var(--text-soft);
+  margin: 2px 0 0 0;
+}
+
+.jd-btn-editar {
+  background: transparent;
+  border: none;
+  color: var(--navy);
+  font-size: 0.85rem;
+  font-weight: 600;
+  font-family: var(--font-family);
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.jd-btn-editar:hover {
+  opacity: 0.6;
+}
+
+@media (max-width: 768px) {
+  .jd-stats {
+    grid-template-columns: 1fr;
+  }
+  .jd-docentes-grid {
+    grid-template-columns: 1fr;
+  }
+  .jd-docente-row:nth-child(odd) {
+    border-right: none;
+    padding-right: 0;
+  }
+}

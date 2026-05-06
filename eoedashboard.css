@@ -1,0 +1,144 @@
+@import '../shared.css';
+
+/* ── HEADER DE PÁGINA ── */
+.eoe-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.eoe-page-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.eoe-page-subtitle {
+  font-size: 0.85rem;
+  color: var(--text-soft);
+  margin-top: 2px;
+}
+
+.eoe-btn-nueva-acta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  font-size: 0.9rem;
+}
+
+/* ── ACCESOS RÁPIDOS ── */
+.eoe-accesos-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.eoe-acceso-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 20px !important;
+  cursor: pointer;
+  border: none;
+  text-align: left;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  margin-bottom: 0 !important;
+}
+
+.eoe-acceso-card:hover {
+  border-color: var(--accent-blue) !important;
+  box-shadow: 0 12px 30px -10px rgba(74, 99, 224, 0.2);
+  transform: translateY(-4px);
+}
+
+.eoe-acceso-label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--navy);
+  flex: 1;
+}
+
+/* ── CARD HEADER ── */
+.eoe-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.eoe-ver-todas {
+  font-size: 0.85rem;
+  color: var(--accent-blue);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.eoe-ver-todas:hover {
+  text-decoration: underline;
+}
+
+/* ── ACTAS ── */
+.eoe-acta-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 0;
+  border-top: 1px solid var(--gray-200);
+}
+
+.eoe-acta-icon {
+  width: 36px;
+  height: 36px;
+  background: var(--gray-100);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.eoe-acta-info {
+  flex: 1;
+}
+
+.eoe-acta-nombre {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.eoe-acta-tipo {
+  font-size: 0.78rem;
+  color: var(--text-soft);
+  margin-top: 2px;
+}
+
+.eoe-acta-fecha {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+/* ── EVENTOS ── */
+.eoe-eventos-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+@media (max-width: 768px) {
+  .eoe-accesos-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .eoe-accesos-grid {
+    grid-template-columns: 1fr;
+  }
+}
